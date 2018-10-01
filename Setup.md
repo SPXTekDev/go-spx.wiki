@@ -4,7 +4,7 @@ The first step is download and install Geth. You could follow the steps provided
 
 ### Ubuntu 16.04
 
-Clone the repo: \n
+Clone the repo: 
 
 `# git clone https://github.com/SphinxCoinDev/go-spx.git`
 

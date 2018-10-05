@@ -20,4 +20,6 @@ Each SPX10 coin equals 10 coins of the above mentioned coins .... 1 SPX10 = 100 
 SPX10 can be obtained through the [**SphinxCoin Platform**](https://platform.sphinxcoin.net)
 
 
+**Setup**
+
 To setup and start connecting to the SphinxCoin (SPX10) network, kindly follow the instructions on the [Setup](https://github.com/SphinxCoinDev/go-spx/wiki/Setup) page.

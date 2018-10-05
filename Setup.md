@@ -42,9 +42,9 @@ Initiate the node:
 
 Create the static nodes file:
 
-`nano ~/.spx/.../static-nodes`
+`nano ~/.spx/.../static-nodes.json`
 
-Copy the content from this link ....
+Copy the content from this link [static-nodes.json](https://github.com/SphinxCoinDev/go-spx/wiki/Static-Nodes).
 
 Create your wallet:
 

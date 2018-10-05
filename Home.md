@@ -1,6 +1,6 @@
 ##  Welcome to the SphinxCoin Wiki
 
-SphinxCoin (SPX10) is "Crypto-Basket Coin" (CBC) that represents a group of coins (the basket), where its base value is the sum of all its underlying coins, and bases its total value on a reference coin outside its basket; every CBC should be backed up by its designated value of basket coins.
+SphinxCoin (SPX10) is a "Crypto-Basket Coin" (CBC) that represents a group of coins (the basket), where its face value is the sum of all its underlying coins, and bases its total value on a reference coin outside its basket; every CBC should be backed up by its designated value of basket coins.
 
 **SPX10 is composed of 10 coins from 10 symbols:**
 

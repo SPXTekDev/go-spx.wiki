@@ -30,7 +30,7 @@ Move back to root SPX folder and create the genesis file:
 
 `cd .. && nano ~/spx/genesis.json`
 
-Copy the genesis.json file from this link .
+Copy the genesis.json file from this link [genesis.json](https://github.com/SphinxCoinDev/go-spx/wiki/Genesis-File).
 
 Create the data folder:
 

@@ -17,7 +17,7 @@ SphinxCoin (SPX10) is a "Crypto-Basket Coin" (CBC) that represents a group of co
 
 Each SPX10 coin equals 10 coins of the above mentioned coins .... 1 SPX10 = 100 coins.
 
-SPX10 can be obtained through the [**SphinxCoin Platform**](https://platform.sphinxcoin.net)
+SPX10 can be obtained through the [**SphinxCoin Platform**](https://platform.sphinxcoin.net){target="_blank"}
 
 <a href="https://platform.sphinxcoin.net" target="_blank">**SphinxCoin Platform**</a>
 

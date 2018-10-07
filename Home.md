@@ -23,4 +23,4 @@ SPX10 can be obtained through the [**SphinxCoin Platform**](https://platform.sph
 
 **Setup**
 
-To setup and start connecting to the SphinxCoin (SPX10) network, kindly follow the instructions on the [Setup](https://github.com/SphinxCoinDev/go-spx/wiki/Setup) page.
+To setup and start connecting to the SphinxCoin (SPX10) network, kindly follow the instructions on the [Setup](https://github.com/SphinxCoinDev/go-spx/wiki/2.-Setup) page.
